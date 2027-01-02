@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2027-01-03",
+      "copyright": "图坦卡蒙金棺展件，大埃及博物馆，吉萨，埃及 (© Mohamed el-Shahed/Getty Images)",
+      "jpg": "https://cn.bing.com/th?id=OHR.GoldenKing_ZH-CN5495620154_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.GoldenKing_ZH-CN5495620154_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.GoldenKing_ZH-CN5495620154_400x240.jpg"
+    },
+    {
       "date": "2027-01-02",
       "copyright": "倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国 (© Roberto Moiola/Getty Images)",
       "jpg": "https://cn.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.FibonacciFern_ZH-CN3882237848_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.FibonacciFern_ZH-CN3882237848_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.FibonacciFern_ZH-CN3882237848_400x240.jpg"
-    },
-    {
-      "date": "2026-11-22",
-      "copyright": "西班牙坎塔布里亚自治区的圣胡斯塔隐修院与小教堂 (© Tramont_ana/Getty Images)",
-      "jpg": "https://cn.bing.com/th?id=OHR.JustaHermitage_ZH-CN3751022621_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.JustaHermitage_ZH-CN3751022621_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.JustaHermitage_ZH-CN3751022621_400x240.jpg"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2160,
+  "total": 2161,
   "totalPages": 52,
   "hasMore": true
 }
